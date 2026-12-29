@@ -3,7 +3,7 @@
 AI/ML engineer building LLM agents, RAG systems, and ML pipelines in production.
 M.S. Data Science, Florida State University. Based in Tallahassee, FL.
 
-**Live portfolio:** https://venki-portfolio.vercel.app
+**Live portfolio:** https://venki-portfolio-zv56.vercel.app
 
 [LinkedIn](https://www.linkedin.com/in/naga-venkat-m-a67885202/) ·
 [GitHub](https://github.com/naga508) ·
