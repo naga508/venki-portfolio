@@ -1,23 +1,27 @@
-# venki.dev Portfolio
+# Naga Venkat Marneni
 
-Single-page developer portfolio for Naga Venkat Marneni. Terminal / git-log theme,
-built with Next.js 14 (App Router), plain React, and plain CSS. No backend; it
-exports to static HTML.
+AI/ML engineer building LLM agents, RAG systems, and ML pipelines in production.
+M.S. Data Science, Florida State University. Based in Tallahassee, FL.
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
-Then open http://localhost:3000 (needs Node.js 18.17+).
+**Live portfolio:** https://venki-portfolio.vercel.app
 
-## Edit
-- `app/page.jsx`: hero, git-log timeline, work, projects, and education.
-- `content/posts.js`: blog posts.
-- `app/globals.css`: the theme. The `:root` variables at the top control colors
-  (`--green` is the cyan accent, `--amber` the git-log hash color).
+[LinkedIn](https://www.linkedin.com/in/naga-venkat-m-a67885202/) ·
+[GitHub](https://github.com/naga508) ·
+[Kaggle](https://www.kaggle.com/marneninagavenkat) ·
+marneninagavenkat1@gmail.com
 
-## Deploy
-Push to GitHub and import the repo at vercel.com (it auto-detects Next.js). For a
-custom domain, add `venki.dev` under Project, Settings, Domains and set the DNS
-records Vercel shows.
+## What I work on
+- LLM agents and agentic workflows (LangChain, LangGraph, MCP), from prototype to production.
+- RAG and retrieval over real data, vector search, and structured outputs.
+- Model fine-tuning (LoRA/QLoRA, PEFT, RLHF) and LLM evaluation and benchmarking.
+- The engineering around it: observability, evals, and CI/CD on AWS.
+
+A few things I have built: an open-source
+[computer-use agent](https://github.com/naga508/interface-ai-computer-use),
+a [published LLM evaluation benchmark](https://www.kaggle.com/marneninagavenkat),
+and more on the live site.
+
+## About this repo
+Source for my portfolio: a terminal / git-log themed single-page site built with
+Next.js 14 and plain CSS. Blog posts live in `content/posts.js`. To run it locally,
+`npm install` then `npm run dev`.
