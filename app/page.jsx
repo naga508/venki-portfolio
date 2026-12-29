@@ -1,4 +1,5 @@
 import Nav from '../components/Nav';
+import { getAllPosts } from '../content/posts';
 
 const PROJECTS = [
   {
@@ -432,10 +433,34 @@ export default function Page() {
             ))}
           </section>
 
+          {/* WRITING */}
+          <section id="writing">
+            <p className="label">
+              <b>## 03</b>/writing{' '}
+              <span className="faint">— notes on agents, evals, and shipping</span>
+            </p>
+            <div className="writing-section">
+              {getAllPosts()
+                .slice(0, 3)
+                .map((p) => (
+                  <div className="post-item" key={p.slug}>
+                    <a href={`/writing/${p.slug}`}>{p.title}</a>
+                    <div className="post-meta">
+                      {p.date} · {p.tags.join(' · ')}
+                    </div>
+                    <div className="post-sum">{p.summary}</div>
+                  </div>
+                ))}
+            </div>
+            <a className="all-posts" href="/writing">
+              all posts →
+            </a>
+          </section>
+
           {/* EDUCATION */}
           <section id="education">
             <p className="label">
-              <b>## 03</b>/education
+              <b>## 04</b>/education
             </p>
             <div className="edu">
               <div>

@@ -128,3 +128,40 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:26px 0 44px}
   .r-when{text-align:left}
   summary{flex-wrap:wrap}
 }
+
+/* writing (home teaser + list) */
+.writing-section .post-item{padding:14px 0;border-top:1px dashed var(--border)}
+.writing-section .post-item:first-of-type{border-top:none}
+.post-item a{color:var(--fg);font-weight:700}
+.post-item a:hover{color:var(--green);text-decoration:none}
+.post-meta{color:var(--faint);font-size:12.5px;margin-top:2px}
+.post-sum{color:var(--muted);font-size:13.5px;margin-top:4px;max-width:660px}
+.all-posts{display:inline-block;margin-top:14px;color:var(--green);font-size:13.5px}
+.all-posts:hover{text-decoration:none;opacity:.85}
+
+/* writing nav */
+.wn{position:sticky;top:0;z-index:40;background:rgba(11,13,16,.82);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.wn-inner{max-width:760px;margin:0 auto;padding:11px 20px;display:flex;
+  gap:18px;align-items:center;flex-wrap:wrap}
+.wn-inner .home{color:var(--green);font-weight:700}
+.wn-inner a{color:var(--muted);font-size:13.5px}
+.wn-inner a:hover{color:var(--fg);text-decoration:none}
+.wn-sp{flex:1}
+
+/* article */
+.article-wrap{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+.post-list-head{color:var(--faint);font-size:13px;margin:0 0 24px}
+.post-list-head b{color:var(--green)}
+.back{color:var(--muted);font-size:13px;display:inline-block;margin-bottom:26px}
+.back:hover{color:var(--green);text-decoration:none}
+.article h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0 0 8px}
+.article .a-meta{color:var(--faint);font-size:13px}
+.article .tags{margin:12px 0 26px}
+.a-p{color:var(--fg);margin:0 0 16px;line-height:1.75}
+.a-h2{color:var(--green);font-size:18px;margin:28px 0 10px}
+.a-ul{margin:0 0 16px;padding-left:20px}
+.a-ul li{margin:6px 0;color:var(--fg)}
+.a-ul li::marker{color:var(--faint)}
+.a-code{background:var(--panel);border:1px solid var(--border);border-radius:8px;
+  padding:14px 16px;overflow-x:auto;font-size:13px;color:var(--fg);margin:0 0 18px;line-height:1.6}
